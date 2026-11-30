@@ -17,7 +17,7 @@ html, body {
 }
 
 .wave {
-  background: url("wave0.svg");
+  background: url("https://casemot.github.io/mysp/wave0.svg");
   position: absolute;
   width: 200%;
   height: 100%;
